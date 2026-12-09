@@ -28,6 +28,9 @@ over 24 candles is never bought):
 
 Position size follows the 24-candle strength ranking (48/38/30% of
 holdings), scaled by volatility and capped at 100% total exposure.
+Trend and breakout entries add a spread boost to that size; coiled
+entries do not, because their spread is still small by design and
+the rank share already reflects the wind-up's strength.
 Winners pyramid: a further 20% tranche is added on a new high with
 a strengthening spread, or on a shallow dip (1.2-2.8% under the
 peak) while the trend readings still point up and the position is
